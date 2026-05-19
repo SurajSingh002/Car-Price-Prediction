@@ -1,4 +1,4 @@
-# 🚗 Car Price Prediction using Machine Learning
+# 🚗 AutoValueX: AI-Powered Car Valuation & Customization Estimator
 
 👋 About Me  
 Hi, I'm *Suraj Singh*, a B.Tech Final Year student and aspiring Data Science & Machine Learning Engineer.
