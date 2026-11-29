@@ -1,7 +1,7 @@
 # 🚗 AutoValueX: AI-Powered Car Valuation & Customization Estimator
 
 👋 About Me  
-Hi, I'm *Suraj Singh*, a B.Tech Final Year student and aspiring Data Science & Machine Learning Engineer.
+ Hi, I'm Suraj Singh, B.Tech graduate (2026) Aspiring Data Analyst.
 
 
 # 📌 Project Overview
@@ -106,9 +106,3 @@ streamlit run app.py
 # 👨‍💻 Author
 
 ## Suraj Singh
-
-B.Tech Final Year Student  
-Aspiring Data Science & Machine Learning Engineer
-
-GitHub Profile:  
-https://github.com/SurajSingh002
